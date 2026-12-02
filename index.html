@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Street Cricket Points Table</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div>
+        <h1 id="tournament-title">Street Cricket Tournament</h1>
+        <p id="welcome-banner" class="welcome-text"></p>
+      </div>
+      <button id="change-prefs-btn" class="btn-secondary" type="button">Change Team</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Points Table</h2>
+      <p class="subtitle">Win = 2 pts · Tie = 1 pt · Loss = 0 pts</p>
+      <div class="table-wrapper">
+        <table id="points-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Team</th>
+              <th>P</th>
+              <th>W</th>
+              <th>L</th>
+              <th>T</th>
+              <th>RD</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody id="points-tbody">
+            <tr><td colspan="8" class="center">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Match Results</h2>
+      <div id="matches-list" class="matches-grid"></div>
+    </section>
+  </main>
+
+  <!-- 2-Step Onboarding Modal -->
+  <div id="onboarding-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <!-- Step 1: Nickname -->
+      <form id="step-1-form">
+        <p class="step-indicator">Step 1 of 2</p>
+        <h2 id="modal-title">Welcome to the Tournament!</h2>
+        <label for="nickname-input">What's your nickname?</label>
+        <input id="nickname-input" type="text" placeholder="e.g. Teja" required maxlength="30" />
+        <button type="submit" class="btn-primary">Next</button>
+      </form>
+
+      <!-- Step 2: Favourite Team -->
+      <form id="step-2-form" class="hidden">
+        <p class="step-indicator">Step 2 of 2</p>
+        <h2>Pick Your Favourite Team</h2>
+        <label for="team-select">We'll highlight them in the table:</label>
+        <select id="team-select" required></select>
+        <div class="modal-actions">
+          <button type="button" id="back-btn" class="btn-secondary">Back</button>
+          <button type="submit" class="btn-primary">Show Table</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

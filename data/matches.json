@@ -1,0 +1,21 @@
+{
+  "tournamentName": "Gully Premier League 2026",
+  "teams": [
+    "Charminar Chargers",
+    "Banjara Blasters",
+    "Jubilee Giants",
+    "Secunderabad Strikers",
+    "Gachibowli Ghosts"
+  ],
+  "matches": [
+    { "id": 1, "teamA": "Charminar Chargers", "scoreA": 84, "teamB": "Banjara Blasters", "scoreB": 78 },
+    { "id": 2, "teamA": "Jubilee Giants", "scoreA": 65, "teamB": "Secunderabad Strikers", "scoreB": 65 },
+    { "id": 3, "teamA": "Charminar Chargers", "scoreA": 92, "teamB": "Jubilee Giants", "scoreB": 80 },
+    { "id": 4, "teamA": "Banjara Blasters", "scoreA": 71, "teamB": "Secunderabad Strikers", "scoreB": 74 },
+    { "id": 5, "teamA": "Charminar Chargers", "scoreA": 60, "teamB": "Secunderabad Strikers", "scoreB": 68 },
+    { "id": 6, "teamA": "Banjara Blasters", "scoreA": 88, "teamB": "Jubilee Giants", "scoreB": 79 },
+    { "id": 7, "teamA": "Jubilee Giants", "scoreA": 95, "teamB": "Charminar Chargers", "scoreB": 90 },
+    { "id": 8, "teamA": "Secunderabad Strikers", "scoreA": 82, "teamB": "Banjara Blasters", "scoreB": 82 },
+    { "id": 9, "teamA": "Charminar Chargers", "scoreA": 76, "teamB": "Banjara Blasters", "scoreB": null }
+  ]
+}
